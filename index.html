@@ -693,10 +693,11 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 
 /* the in-class code box beside "Your name" (inclass_code.py) */
 /* the example menu gives up the room the code box takes, so Save as PDF stays on the first line at 1440 */
-.bd-toolbar .bd-preset{width:11rem; max-width:11rem;}
-.bd-toolbar .bd-name{width:8.4rem;} .bd-toolbar .bd-who{width:6.6rem;} .bd-toolbar .bd-code{width:6.2rem;}
-.bd-code{width:6.2rem; text-transform:uppercase; letter-spacing:.04em; font-weight:700;}
-.bd-code::placeholder{text-transform:none; letter-spacing:0; font-weight:500;}
+.bd-toolbar .bd-preset{width:10.4rem; max-width:10.4rem;}
+/* the code box fits the longest code (COTTONWOOD-90, 13 characters) without clipping */
+.bd-toolbar .bd-name{width:8.2rem;} .bd-toolbar .bd-who{width:6.2rem;} .bd-toolbar .bd-code{width:7.4rem; padding-inline:.4rem; font-size:.68rem;}
+.bd-code{width:7.4rem; text-transform:uppercase; letter-spacing:0; font-weight:700;}
+.bd-code::placeholder{text-transform:none; letter-spacing:0; font-weight:500; font-size:.74rem;}
 .bd-code.ok{border-color:#2f7d4f !important; background:#eef7f0; color:#1f5e3a;}
 .bd-code.bad{border-color:#c0703a !important; background:#fdf3ec;}
 
