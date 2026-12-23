@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>SOS 110 — Module 2 Review: Ecosystem Services of Grand Canyon National Park</title>
+<title>SOS 110 — In-class Assignment 1: Ecosystem Services of Grand Canyon National Park</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -416,6 +416,9 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
   .fl-side{order:2;}
 }
 
+/* Save as PDF help, the last sentence of Submission (review_kit, 2026-12-22) */
+.ag-pdfline a{color:var(--accent); font-weight:700; font-size:1em; border-bottom:0; text-decoration:underline; text-underline-offset:.14em;}
+
 @media(max-width:1080px){
   .ag-cols{grid-template-columns:1fr; overflow-y:auto;}
   .ag-col{padding:.6rem 0; border-left:0 !important; border-top:1px solid var(--line);}
@@ -688,6 +691,44 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 .bd-ui{font-family:'Inter',sans-serif; font-weight:700; font-size:.94em; color:var(--forest);}
 .bd-i b.pos{color:#2f7d4f; font-weight:900;} .bd-i b.neg{color:#A4373A; font-weight:900;}
 
+/* the in-class code box beside "Your name" (inclass_code.py) */
+/* the example menu gives up the room the code box takes, so Save as PDF stays on the first line at 1440 */
+.bd-toolbar .bd-preset{width:11rem; max-width:11rem;}
+.bd-toolbar .bd-name{width:8.4rem;} .bd-toolbar .bd-who{width:6.6rem;} .bd-toolbar .bd-code{width:6.2rem;}
+.bd-code{width:6.2rem; text-transform:uppercase; letter-spacing:.04em; font-weight:700;}
+.bd-code::placeholder{text-transform:none; letter-spacing:0; font-weight:500;}
+.bd-code.ok{border-color:#2f7d4f !important; background:#eef7f0; color:#1f5e3a;}
+.bd-code.bad{border-color:#c0703a !important; background:#fdf3ec;}
+
+/* ═══ review_kit: Save / Open / Undo, the saved line, the confirm box ═══ */
+.rk-file{display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; margin-bottom:.45rem;}
+.rk-file .bd-btn{padding:.28rem .55rem; font-size:.72rem;}
+.rk-saved{flex-basis:100%; font-size:.64rem; font-style:italic; color:#7d8c85; line-height:1.35;}
+.rk-saved.warn{color:#A4373A; font-style:normal; font-weight:700;}
+.rk-saved b{color:var(--forest);}
+.bd-btn[disabled]{opacity:.45; cursor:default;}
+.bd-btn[disabled]:hover{border-color:var(--line);}
+.rk-cfm{width:min(28rem,100%);}
+.rk-cfm-t{font-family:'Merriweather',serif; font-size:.92rem; line-height:1.55; color:#2b3a34; margin:.2rem 0 .4rem;}
+.rk-cfm-t b{color:var(--forest);}
+.rk-pdfkey th{font-size:clamp(.7rem,1.04vw,.8rem);}
+.rk-ilink{color:var(--forest-mid); font-family:'Inter',sans-serif; font-weight:700; font-size:.92em;
+  text-decoration:underline; text-underline-offset:.15em;}
+
+/* the daily in-class code, ?host copy only (inclass_code.py) */
+.ic-code{position:fixed; top:.6rem; left:50%; transform:translateX(-50%); z-index:60; display:flex; align-items:baseline;
+  gap:.55rem; padding:.32rem .9rem; border:1px solid rgba(26,60,52,.22); border-radius:999px; background:rgba(255,255,255,.94);
+  box-shadow:0 4px 14px rgba(20,40,34,.12); cursor:pointer; font-family:'Inter',sans-serif;}
+.ic-code span{font-size:.6rem; font-weight:800; letter-spacing:.15em; text-transform:uppercase; color:#3d6b5c;}
+.ic-code b{font:900 1.2rem 'Inter',sans-serif; letter-spacing:.07em; color:#1A3C34;}
+.ic-codebig{position:fixed; inset:0; z-index:61; background:rgba(14,32,28,.88); display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:1rem; color:#fff; font-family:'Inter',sans-serif; cursor:pointer; text-align:center;}
+.ic-codebig[hidden]{display:none;}
+.ic-codebig span{font-size:clamp(.9rem,1.6vw,1.2rem); font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:#a9d6c6;}
+.ic-codebig b{font:900 clamp(3rem,11vw,9rem) 'Inter',sans-serif; letter-spacing:.06em; line-height:1;}
+.ic-codebig i{font-style:normal; font-size:clamp(.9rem,1.6vw,1.2rem); color:#d7e7e1;}
+.ic-codebig em{font-family:'Merriweather',serif; font-style:italic; font-size:clamp(.85rem,1.4vw,1.05rem); color:#cfe0da; max-width:44ch; margin-top:.4rem;}
+
 
 /* announcements / upcoming assignments */
 .slide[data-type="announce"]{background:linear-gradient(160deg,#f7faf8,#eaf1ed);}
@@ -703,6 +744,8 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
   color:#fff; font-family:'Merriweather',serif; font-weight:800; font-size:clamp(.95rem,1.6vw,1.15rem);
   display:flex; align-items:center; justify-content:center;}
 .an-main{flex:1; min-width:0;}
+.an-name a{color:inherit; text-decoration:underline; text-decoration-color:var(--accent,currentColor); text-decoration-thickness:2px; text-underline-offset:3px;}
+.an-name a:hover{color:var(--accent,inherit);}
 .an-name{font-family:'Merriweather',serif; font-weight:700; color:var(--forest);
   font-size:clamp(1rem,1.75vw,1.3rem); line-height:1.25;}
 .an-detail{font-size:clamp(.78rem,1.25vw,.95rem); color:var(--muted); line-height:1.4; margin-top:.22rem;}
@@ -791,24 +834,24 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 .at-close{margin-top:1rem; font-family:inherit; font-weight:700; color:var(--muted); background:#fff;
   border:1.5px solid var(--line); border-radius:11px; padding:.5rem 1.2rem; cursor:pointer;}
 .at-close:hover{border-color:var(--accent); color:var(--accent);}
-/* Save as PDF help, the last sentence of Submission (review_kit, 2026-12-22) */
-.ag-pdfline a{color:var(--accent); font-weight:700; font-size:1em; border-bottom:0; text-decoration:underline; text-underline-offset:.14em;}
-
-
-/* ═══ review_kit: Save / Open / Undo, the saved line, the confirm box ═══ */
-.rk-file{display:flex; flex-wrap:wrap; align-items:center; gap:.35rem; margin-bottom:.45rem;}
-.rk-file .bd-btn{padding:.28rem .55rem; font-size:.72rem;}
-.rk-saved{flex-basis:100%; font-size:.64rem; font-style:italic; color:#7d8c85; line-height:1.35;}
-.rk-saved.warn{color:#A4373A; font-style:normal; font-weight:700;}
-.rk-saved b{color:var(--forest);}
-.bd-btn[disabled]{opacity:.45; cursor:default;}
-.bd-btn[disabled]:hover{border-color:var(--line);}
-.rk-cfm{width:min(28rem,100%);}
-.rk-cfm-t{font-family:'Merriweather',serif; font-size:.92rem; line-height:1.55; color:#2b3a34; margin:.2rem 0 .4rem;}
-.rk-cfm-t b{color:var(--forest);}
-.rk-pdfkey th{font-size:clamp(.7rem,1.04vw,.8rem);}
-.rk-ilink{color:var(--forest-mid); font-family:'Inter',sans-serif; font-weight:700; font-size:.92em;
-  text-decoration:underline; text-underline-offset:.15em;}
+.at-codein{text-transform:uppercase; letter-spacing:.06em; font-weight:700;}
+.at-codein::placeholder{text-transform:none; letter-spacing:0; font-weight:400;}
+.at-hint{font-size:clamp(.7rem,1.1vw,.8rem); color:var(--muted); font-style:italic; margin-top:.3rem;}
+/* daily code on the ?host copy: small, top-right, on every slide; click for full screen */
+.at-codepill{position:fixed; top:.25rem; right:.6rem; z-index:60; display:flex; align-items:baseline; gap:.45rem;
+  padding:.16rem .75rem .2rem; border-radius:999px; border:1px solid rgba(42,46,51,.18); cursor:pointer;
+  background:rgba(251,249,244,.86); backdrop-filter:blur(3px); box-shadow:0 4px 12px -8px rgba(0,0,0,.35);
+  font-family:'Inter',system-ui,sans-serif; opacity:.9; transition:opacity .15s;}
+.at-codepill:hover{opacity:1;}
+.at-codepill span{font-size:.64rem; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:#7a8189;}
+.at-codepill b{font-size:1.15rem; font-weight:900; letter-spacing:.06em; color:#22262b;}
+.at-codebig{position:fixed; inset:0; z-index:130; background:rgba(20,24,28,.88); display:flex; flex-direction:column;
+  align-items:center; justify-content:center; gap:.8rem; color:#fff; text-align:center; cursor:pointer; padding:1rem;
+  font-family:'Inter',system-ui,sans-serif;}
+.at-codebig[hidden]{display:none;}
+.at-codebig span{font-size:clamp(.9rem,1.6vw,1.2rem); font-weight:800; letter-spacing:.2em; text-transform:uppercase; color:#b3c0c8;}
+.at-codebig b{font-size:clamp(3rem,11vw,9rem); font-weight:900; letter-spacing:.06em; line-height:1;}
+.at-codebig em{font-family:'Merriweather',serif; font-size:clamp(.85rem,1.4vw,1.05rem); color:#dcd5cb;}
 </style>
 </head>
 <body>
@@ -820,14 +863,44 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
     <path d="M-20 150 L-20 150.0 L54 155.6 L128 153.0 L202 155.3 L276 144.6 L350 147.0 L424 144.3 L498 150.2 L572 155.5 L646 153.1 L720 155.1 L794 144.5 L868 147.1 L942 144.3 L1016 150.5 L1020 150 L1020 500 L-20 500 Z" fill="#e8c9a0" opacity="0.93"/><path d="M-20 150 L-20 150.0 L54 155.6 L128 153.0 L202 155.3 L276 144.6 L350 147.0 L424 144.3 L498 150.2 L572 155.5 L646 153.1 L720 155.1 L794 144.5 L868 147.1 L942 144.3 L1016 150.5" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 196 L-20 200.7 L54 198.1 L128 189.9 L202 193.4 L276 190.0 L350 200.1 L424 199.7 L498 200.9 L572 197.8 L646 189.9 L720 193.4 L794 190.1 L868 200.3 L942 199.6 L1016 201.0 L1020 196 L1020 500 L-20 500 Z" fill="#d9975a" opacity="0.91"/><path d="M-20 196 L-20 200.7 L54 198.1 L128 189.9 L202 193.4 L276 190.0 L350 200.1 L424 199.7 L498 200.9 L572 197.8 L646 189.9 L720 193.4 L794 190.1 L868 200.3 L942 199.6 L1016 201.0" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 240 L-20 235.2 L54 236.2 L128 236.1 L202 246.1 L276 242.5 L350 246.1 L424 237.6 L498 235.3 L572 236.1 L646 236.3 L720 246.1 L794 242.5 L868 246.1 L942 237.4 L1016 235.4 L1020 240 L1020 500 L-20 500 Z" fill="#c9722b" opacity="0.89"/><path d="M-20 240 L-20 235.2 L54 236.2 L128 236.1 L202 246.1 L276 242.5 L350 246.1 L424 237.6 L498 235.3 L572 236.1 L646 236.3 L720 246.1 L794 242.5 L868 246.1 L942 237.4 L1016 235.4" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 286 L-20 286.1 L54 291.6 L128 289.0 L202 291.2 L276 280.5 L350 283.0 L424 280.4 L498 286.3 L572 291.6 L646 289.1 L720 291.1 L794 280.4 L868 283.1 L942 280.3 L1016 286.6 L1020 286 L1020 500 L-20 500 Z" fill="#b8703c" opacity="0.87"/><path d="M-20 286 L-20 286.1 L54 291.6 L128 289.0 L202 291.2 L276 280.5 L350 283.0 L424 280.4 L498 286.3 L572 291.6 L646 289.1 L720 291.1 L794 280.4 L868 283.1 L942 280.3 L1016 286.6" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 330 L-20 334.7 L54 332.0 L128 323.8 L202 327.4 L276 324.1 L350 334.2 L424 333.8 L498 334.8 L572 331.7 L646 323.9 L720 327.4 L794 324.2 L868 334.4 L942 333.7 L1016 334.9 L1020 330 L1020 500 L-20 500 Z" fill="#a85a2e" opacity="0.85"/><path d="M-20 330 L-20 334.7 L54 332.0 L128 323.8 L202 327.4 L276 324.1 L350 334.2 L424 333.8 L498 334.8 L572 331.7 L646 323.9 L720 327.4 L794 324.2 L868 334.4 L942 333.7 L1016 334.9" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 368 L-20 363.2 L54 364.2 L128 364.2 L202 374.2 L276 370.6 L350 374.0 L424 365.5 L498 363.3 L572 364.1 L646 364.4 L720 374.2 L794 370.5 L868 374.0 L942 365.3 L1016 363.4 L1020 368 L1020 500 L-20 500 Z" fill="#8f5a3c" opacity="0.83"/><path d="M-20 368 L-20 363.2 L54 364.2 L128 364.2 L202 374.2 L276 370.6 L350 374.0 L424 365.5 L498 363.3 L572 364.1 L646 364.4 L720 374.2 L794 370.5 L868 374.0 L942 365.3 L1016 363.4" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 404 L-20 404.2 L54 409.7 L128 407.0 L202 409.1 L276 398.5 L350 401.0 L424 398.5 L498 404.4 L572 409.6 L646 407.1 L720 409.0 L794 398.4 L868 401.1 L942 398.4 L1016 404.7 L1020 404 L1020 500 L-20 500 Z" fill="#7a4a33" opacity="0.81"/><path d="M-20 404 L-20 404.2 L54 409.7 L128 407.0 L202 409.1 L276 398.5 L350 401.0 L424 398.5 L498 404.4 L572 409.6 L646 407.1 L720 409.0 L794 398.4 L868 401.1 L942 398.4 L1016 404.7" fill="none" stroke="#6b4530" stroke-width="1.6" opacity=".35"/><path d="M-20 452 q140 -14 250 4 q150 22 300 -6 q170 -30 300 8 q120 26 190 6 L1020 500 L-20 500 Z" fill="#3d6b7d" opacity=".92"/><path d="M-20 452 q140 -14 250 4 q150 22 300 -6 q170 -30 300 8 q120 26 190 6" fill="none" stroke="#2b4f5e" stroke-width="2.4" opacity=".8"/>
   </svg>
   <div class="slide-inner col ti-root">
-    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; Module 2 &nbsp;·&nbsp; Review</div>
+    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; In-class Assignment 1</div>
     <h1 class="ti-mega">Ecosystem Services<br>of the Grand Canyon</h1>
     <p class="ti-sub">What the park gives us &mdash; and what we are doing to it</p>
     <div class="ti-tag">SOS 110 &nbsp;&middot;&nbsp; Building a Sustainable World</div>
   </div>
   <div class="footer"></div>
+<script>(function(){
+  if(!new URLSearchParams(location.search).has('host') || document.querySelector('.ic-code')) return;
+  function icCode(d){
+      var W=['SAGUARO','MESQUITE','OCOTILLO','CHOLLA','PALOVERDE','CREOSOTE','JAVELINA','ROADRUNNER',
+        'GILA','HAWK','COYOTE','QUAIL','MONSOON','ARROYO','CANYON','MESA','BUTTE','TORTOISE','BOBCAT',
+        'CACTUS','YUCCA','AGAVE','IRONWOOD','SYCAMORE','COTTONWOOD','WILLOW','HERON','FALCON','OWL',
+        'WREN','LIZARD','BEETLE','SPRING','RIVER','DELTA','DUNE','BASIN','RIDGE','CLOUD','THUNDER',
+        'RAIN','SUNSET','DAWN','EMBER','CEDAR','JUNIPER','PINYON','ASPEN','POPPY','LUPINE','SAGE',
+        'FERN','MOSS','LICHEN','CORAL','OTTER','BISON','ELK','LARK'];
+      var key=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(), str='sos110|attend|'+key+'|ocotillo', h=2166136261;
+      for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619); }
+      h=h>>>0; return W[h%W.length]+'-'+(10+Math.floor(h/W.length)%90); }
+    function icNorm(c){ return String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,''); }
+    function icCodeMatch(c,days){ var t=icNorm(c); if(!t) return null; var d=new Date();
+      for(var i=0;i<=days;i++){ var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()-i); if(icNorm(icCode(x))===t) return x; }
+      return null; }
+    function icDayLabel(d){ return d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'}); }
+  var b=document.createElement('button'), big=document.createElement('div');
+  b.type='button'; b.className='ic-code'; b.title='Click to show the code full-screen';
+  big.className='ic-codebig'; big.hidden=true;
+  big.innerHTML='<span>Today&rsquo;s in-class code</span><b></b><i></i><em>Type it into the In-class code box in the builder. It prints on your PDF.</em>';
+  function paint(){ var d=new Date(), c=icCode(d);
+    b.innerHTML='<span>In-class code</span><b>'+c+'</b>';
+    big.querySelector('b').textContent=c; big.querySelector('i').textContent=icDayLabel(d); }
+  b.addEventListener('click',function(e){ e.stopPropagation(); big.hidden=!big.hidden; });
+  big.addEventListener('click',function(){ big.hidden=true; });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape') big.hidden=true; });
+  document.body.appendChild(b); document.body.appendChild(big); document.body.classList.add('ic-host');
+  paint(); setInterval(paint,60000);   /* a deck left open past midnight rolls over to the new day */
+})();</script>
 </section>
-<section class="slide" data-type="announce" style="--accent:#2D6A4F" data-at-id="m2-review-attendance" data-at-chapter="SOS 110 — Module 2 Review">
+<section class="slide" data-type="announce" style="--accent:#2D6A4F" data-at-id="m2-review-attendance" data-at-chapter="SOS 110 — In-class Assignment 1">
   <div class="slide-inner col">
     <div class="an-head">
       <div class="eyebrow">Announcements</div>
@@ -843,7 +916,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 <section class="slide ag-slide" data-type="assign" style="--accent:#B5651D">
   <div class="slide-inner col ag-root">
 
-    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; Module 2 &nbsp;·&nbsp; Review</div>
+    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; In-class Assignment 1</div>
     <h2 class="heading ag-h">Ecosystem Services of Grand Canyon National Park</h2>
 
     <div class="ag-meta">
@@ -901,7 +974,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
     <div class="ag-sub">
       <div class="ag-sublbl">Submission</div>
       <p class="ag-subtext"><b>Every student must submit their own copy</b> on Canvas before the
-        deadline. Your submission must include <b>Metadata:</b> the title of your work and your name; <b>Format:</b> your mind map exported as a PDF or high-resolution image (.png or .jpeg); <b>Final document:</b> Tasks 1 through 3; <b>References:</b> focus on official sources, such as <i>nps.gov</i> or <i>usgs.gov</i>. <span class="ag-pdfline"><b>Saving the PDF:</b> in the print window, choose <i>Save as PDF</i> as the destination (help for <a class="ag-link" href="https://pureinfotech.com/print-pdf-windows-11-10/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Windows</a>, <a class="ag-link" href="https://support.apple.com/guide/mac-help/save-a-document-as-a-pdf-on-mac-mchlp1531/mac" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Mac</a>, <a class="ag-link" href="https://support.google.com/chrome/answer/1069693" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Chromebook</a>, <a class="ag-link" href="https://support.mozilla.org/en-US/kb/how-print-web-pages-firefox" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Firefox</a>). Your work also saves in this browser as you go.</span></p>
+        deadline. Your submission must include <b>Metadata:</b> the title of your work, your name and the in-class code from the screen; <b>Format:</b> your mind map exported as a PDF or high-resolution image (.png or .jpeg); <b>Final document:</b> Tasks 1 through 3; <b>References:</b> focus on official sources, such as <i>nps.gov</i> or <i>usgs.gov</i>. <span class="ag-pdfline"><b>Saving the PDF:</b> in the print window, choose <i>Save as PDF</i> as the destination (help for <a class="ag-link" href="https://pureinfotech.com/print-pdf-windows-11-10/" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Windows</a>, <a class="ag-link" href="https://support.apple.com/guide/mac-help/save-a-document-as-a-pdf-on-mac-mchlp1531/mac" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Mac</a>, <a class="ag-link" href="https://support.google.com/chrome/answer/1069693" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Chromebook</a>, <a class="ag-link" href="https://support.mozilla.org/en-US/kb/how-print-web-pages-firefox" target="_blank" rel="noopener noreferrer" title="Opens in a new tab">Firefox</a>). Your work also saves in this browser as you go.</span></p>
       
     </div>
 
@@ -911,8 +984,8 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 <section class="slide ag-slide" data-type="rubric" style="--accent:#B5651D">
   <div class="slide-inner col ag-root">
 
-    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; Module 2 &nbsp;·&nbsp; Review</div>
-    <h2 class="heading ag-h">Review Exercise 1: What to Include</h2>
+    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; In-class Assignment 1</div>
+    <h2 class="heading ag-h">In-class Assignment 1: What to Include</h2>
     <p class="ag-obj">Follow each task closely and make every required element easy to identify.</p>
 
     <div class="ag-rule"><span>Scored out of 100</span></div>
@@ -922,7 +995,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
     <div class="ag-sub">
       <div class="ag-sublbl">Remember</div>
       <p class="ag-subtext">Every student submits their own copy on Canvas. Export the mind map
-        as a PDF or a high-resolution image, put <b>your name and the title of your work</b>
+        as a PDF or a high-resolution image, put <b>your name, the title of your work and the in-class code</b>
         on it, and list your <b>references</b>.</p>
     </div>
 
@@ -932,7 +1005,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 <section class="slide ag-slide" data-type="example" style="--accent:#2f7d4f">
   <div class="slide-inner col ag-root ex-root">
 
-    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; Module 2 &nbsp;·&nbsp; Review</div>
+    <div class="eyebrow">SOS 110 &nbsp;·&nbsp; In-class Assignment 1</div>
     <h2 class="heading ag-h">Example: What Task 2 Looks Like</h2>
     <p class="ag-obj">One cluster from a class diagram. It demonstrates the foundation
       of what Task 2 is asking for: services connected to the outcomes they lead to.</p>
@@ -955,12 +1028,13 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
   <div class="bd-root" data-bd>
     <div class="bd-top">
       <div class="bd-titlewrap">
-        <div class="eyebrow">SOS 110 &nbsp;·&nbsp; Module 2 Review</div>
+        <div class="eyebrow">SOS 110 &nbsp;·&nbsp; In-class Assignment 1</div>
         <h2 class="heading bd-h">Ecosystem Services of Grand Canyon National Park</h2>
       </div>
       <div class="bd-toolbar">
         <input class="bd-name" data-name type="text" maxlength="42" placeholder="Title of your work…" aria-label="Title of your work">
         <input class="bd-name bd-who" data-author type="text" maxlength="42" placeholder="Your name" aria-label="Your name">
+        <input class="bd-name bd-code" data-code type="text" maxlength="40" placeholder="In-class code" aria-label="In-class code, from the screen in class" title="The code shown on the screen in class" spellcheck="false" autocomplete="off" autocapitalize="characters">
         <div class="bd-modes" role="group" aria-label="Tool">
           <button class="bd-mode active" type="button" data-mode="move" title="Drag components around">✋ Move</button>
           <button class="bd-mode" type="button" data-mode="link" title="Drag from one component to another to connect them">➜ Connect</button>
@@ -1175,7 +1249,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
           <button class="bd-modal-x" type="button" data-info-close aria-label="Close">&times;</button>
         </div>
         <div class="bd-modal-body bd-i">
-          <p class="bd-i-lead">This builds the mind map the Module 2 Review asks for, in its three
+          <p class="bd-i-lead">This builds the mind map In-class Assignment 1 asks for, in its three
             labeled sections, and saves the whole thing as a PDF to hand in.</p>
 
           <div class="bd-i-rule"><span>The three tasks</span></div>
@@ -1786,6 +1860,34 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
         t3chal=wrap.querySelector('[data-t3chal]'),  t3link=wrap.querySelector('[data-t3link]'),
         t3human=wrap.querySelector('[data-t3human]'),t3sol=wrap.querySelector('[data-t3sol]'),
         nameEl=wrap.querySelector('[data-name]'),    whoEl=wrap.querySelector('[data-author]');
+    var codeEl=wrap.querySelector('[data-code]');
+
+    function icCode(d){
+      var W=['SAGUARO','MESQUITE','OCOTILLO','CHOLLA','PALOVERDE','CREOSOTE','JAVELINA','ROADRUNNER',
+        'GILA','HAWK','COYOTE','QUAIL','MONSOON','ARROYO','CANYON','MESA','BUTTE','TORTOISE','BOBCAT',
+        'CACTUS','YUCCA','AGAVE','IRONWOOD','SYCAMORE','COTTONWOOD','WILLOW','HERON','FALCON','OWL',
+        'WREN','LIZARD','BEETLE','SPRING','RIVER','DELTA','DUNE','BASIN','RIDGE','CLOUD','THUNDER',
+        'RAIN','SUNSET','DAWN','EMBER','CEDAR','JUNIPER','PINYON','ASPEN','POPPY','LUPINE','SAGE',
+        'FERN','MOSS','LICHEN','CORAL','OTTER','BISON','ELK','LARK'];
+      var key=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(), str='sos110|attend|'+key+'|ocotillo', h=2166136261;
+      for(var i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619); }
+      h=h>>>0; return W[h%W.length]+'-'+(10+Math.floor(h/W.length)%90); }
+    function icNorm(c){ return String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,''); }
+    function icCodeMatch(c,days){ var t=icNorm(c); if(!t) return null; var d=new Date();
+      for(var i=0;i<=days;i++){ var x=new Date(d.getFullYear(),d.getMonth(),d.getDate()-i); if(icNorm(icCode(x))===t) return x; }
+      return null; }
+    function icDayLabel(d){ return d.toLocaleDateString(undefined,{weekday:'short',month:'short',day:'numeric'}); }
+    function icMatch(){ var c=codeEl? String(codeEl.value||'').trim() : ''; return c? icCodeMatch(c,21) : null; }
+    /* colours the box and returns the checklist detail; called from analyse() */
+    function icPaint(){ if(!codeEl) return ''; var c=String(codeEl.value||'').trim(), m=icMatch();
+      codeEl.classList.toggle('ok',!!m); codeEl.classList.toggle('bad',!!c && !m);
+      codeEl.title= !c? 'The code shown on the screen in class' : m? 'Matches the code for '+icDayLabel(m) : 'Not recognized: check the code on the screen';
+      return !c? ' (enter the code from the screen)' : m? '' : ' (code not recognized)'; }
+    /* the PDF line: the canonical spelling and its day when it matches */
+    function icPrint(){ var c=codeEl? String(codeEl.value||'').trim() : '', m=icMatch();
+      return !c? ' &middot; <span style="color:#a4373a">no in-class code</span>' : m?
+        ' &middot; In-class code <strong>'+icCode(m)+'</strong> ('+icDayLabel(m)+')' :
+        ' &middot; In-class code &ldquo;'+pesc(c)+'&rdquo; <span style="color:#a4373a">(not recognized)</span>'; }
     function fv(e){ return e ? (e.value||'').trim() : ''; }
     var t2ex={}, t2rel={};
     SERVICE.forEach(function(c){
@@ -1892,7 +1994,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
         {ok:!!linkedService(),   t:'The service it harms is identified'},
         {ok:!!fv(t3human),       t:'The human factor is explained'},
         {ok:!!fv(t3sol),         t:'A solution is proposed'},
-        {ok:!!(fv(nameEl)&&fv(whoEl)), t:'Title and your name entered'}
+        {ok:!!(fv(nameEl)&&fv(whoEl)&&icMatch()), t:'Title, your name and the in-class code'+icPaint()}
       ];
       var refN=fv(refsEl).split(/\n+/).filter(function(t){ return t.trim(); }).length;
       var t4=[{ok:refN>0, t:'References listed ('+refN+'), in ✎ Task 1'}];
@@ -1943,7 +2045,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
               rows2:rows2};
     }
 
-    [refsEl,t3chal,t3human,t3sol,nameEl,whoEl].forEach(function(e){
+    [refsEl,t3chal,t3human,t3sol,nameEl,whoEl,codeEl].forEach(function(e){
       if(e) e.addEventListener('input',analyse); });
     SERVICE.forEach(function(c){
       [t2ex[c],t2rel[c]].forEach(function(e){ if(e) e.addEventListener('input',analyse); }); });
@@ -2271,9 +2373,9 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
         '<link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">'+
         '<style>'+PRINT_CSS+'</style></head><body>'+
         '<header class="pc-head">'+
-          '<div class="pc-kicker">SOS 110 &middot; Module 2 Review &middot; Grand Canyon National Park</div>'+
+          '<div class="pc-kicker">SOS 110 &middot; In-class Assignment 1 &middot; Grand Canyon National Park</div>'+
           '<h1>'+pesc(title)+'</h1>'+
-          '<div class="pc-meta">'+(who?'<strong>'+pesc(who)+'</strong> &middot; ':'')+when+'</div>'+
+          '<div class="pc-meta">'+(who?'<strong>'+pesc(who)+'</strong> &middot; ':'')+when+icPrint()+'</div>'+
         '</header>'+
         table+
         '<section class="pc-t2d"><h2>Task 2 &middot; Diagram</h2>'+
@@ -2286,7 +2388,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
           '</figcaption></figure></section>'+
         impact+
         refs+
-        '<footer class="pc-foot">Built in the Module 2 Systems Builder. SOS 110, Module 2 Review. '+
+        '<footer class="pc-foot">Built in the Module 2 Systems Builder. SOS 110, In-class Assignment 1. '+
           'Every student submits their own copy on Canvas.</footer>'+
         '</body></html>';
 
@@ -2418,7 +2520,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 
 <div class="menu" id="menu">
   <button class="menu-close" onclick="toggleMenu(false)" aria-label="Close menu">&times;</button>
-  <h3>Module 2 Review &mdash; Jump to a slide</h3>
+  <h3>In-class Assignment 1 &middot; Jump to a slide</h3>
   <div class="menu-grid"><button class="menu-item" data-go="0"><span class="menu-num">1</span>Title</button><button class="menu-item" data-go="1"><span class="menu-num">2</span>Announcements</button><button class="menu-item" data-go="2"><span class="menu-num">3</span>The Assignment</button><button class="menu-item" data-go="3"><span class="menu-num">4</span>What to Include</button><button class="menu-item" data-go="4"><span class="menu-num">5</span>Example Diagram</button><button class="menu-item" data-go="5"><span class="menu-num">6</span>★ Module 2 Systems Builder</button></div>
 </div>
 
@@ -2429,7 +2531,7 @@ img.bleed{position:absolute; inset:0; width:100%; height:100%; object-fit:cover;
 if(!window.__deckLiveReady){
   window.__deckLiveReady = new Promise(function(res){ window.__deckLiveResolve = res; });
 }
-const slides = Array.from(document.querySelectorAll('.slide'));
+const slides = Array.from(document.querySelectorAll('.slide')).filter(s => !s.closest('.sp-pop'));   // slides inside a pop-up are not deck slides
 let cur = 0;
 const progress = document.getElementById('progress');
 const counter  = document.getElementById('counter');
@@ -2470,19 +2572,28 @@ function show(i, back){
   counter.textContent = (cur+1)+' / '+slides.length;
   location.hash = 'slide-'+(cur+1);
 }
+// A bespoke slide may claim a clicker press by defining s.__deckNext / s.__deckPrev
+// and returning true (e.g. a host-run game that reveals and advances on the clicker).
+// Slides without them are unaffected.
 function next(){
   const s = slides[cur], n = stageItems(s).length;
+  if(typeof s.__deckNext === 'function' && s.__deckNext()) return;
   if(n){ const k = stageShown(s); if(k < n){ setStage(s, k + 1); return; } }
   show(cur+1);
 }
 function prev(){
   const s = slides[cur];
+  if(typeof s.__deckPrev === 'function' && s.__deckPrev()) return;
   if(stageItems(s).length){ const k = stageShown(s); if(k > 0){ setStage(s, k - 1); return; } }
   show(cur-1, true);
 }
 
 document.addEventListener('keydown', e=>{
   if(menu.classList.contains('open')){ if(e.key==='Escape') toggleMenu(false); return; }
+  // let focused form fields keep their keys (typing, sliders), and let Space activate a focused button
+  const tg = e.target;
+  if(tg && tg.closest && tg.closest('input, textarea, select, [contenteditable=""], [contenteditable="true"]')) return;
+  if(e.key===' ' && tg && tg.closest && tg.closest('button, [role="button"], a[href]')) return;
   switch(e.key){
     case 'ArrowRight': case 'PageDown': case ' ': e.preventDefault(); next(); break;
     case 'ArrowLeft':  case 'PageUp': e.preventDefault(); prev(); break;
@@ -2569,11 +2680,22 @@ show(start);
   function localBackend(){
     // same-origin, cross-tab fallback (also used for preview / offline).
     // Single browser = no contention, so everything lives in one localStorage doc.
+    // It also enforces Firestore's no-nested-arrays rule, because a slide tested only
+    // in local mode would otherwise ship a payload that Firestore silently rejects.
+    const noNested = (v, path, inArr) => {
+      if(Array.isArray(v)){
+        if(inArr) throw new Error('nested array at '+path+' — Firestore rejects these');
+        v.forEach((x,i)=>noNested(x, path+'['+i+']', true));
+      } else if(v && typeof v==='object'){
+        for(const k in v) noNested(v[k], path?path+'.'+k:k, false);
+      }
+    };
     const subs = {};                       // 'coll:id' -> [thunk,...]
     const sk = (coll,id) => 'iv:'+coll+':'+id;
     const key = (coll,id) => coll+':'+id;
     const read = (coll,id) => { try{ return JSON.parse(localStorage.getItem(sk(coll,id))||'{}'); }catch(e){ return {}; } };
-    const write = (coll,id,d) => localStorage.setItem(sk(coll,id), JSON.stringify(d));
+    const write = (coll,id,d) => { noNested(d, coll+'/'+id, false);
+      localStorage.setItem(sk(coll,id), JSON.stringify(d)); };
     const emit = (coll,id) => (subs[key(coll,id)]||[]).forEach(t=>t());
     const on = (coll,id,thunk) => { (subs[key(coll,id)]=subs[key(coll,id)]||[]).push(thunk); thunk(); return ()=>{}; };
     function applyInc(target,obj){
@@ -2594,6 +2716,7 @@ show(start);
       bump(coll,id,k,delta){ merge(coll,id,{counts:{[k]:{__inc:(delta===undefined?1:delta)}}}); },
       reset(coll,id){ const d=read(coll,id); d.counts={}; write(coll,id,d); emit(coll,id); },
       subscribeDoc(coll,id,cb){ return on(coll,id, ()=>cb(read(coll,id))); },
+      subscribeMain(coll,id,cb){ return on(coll,id, ()=>cb(read(coll,id))); },
       setDoc(coll,id,obj){ write(coll,id, applyInc({},obj)); emit(coll,id); },
       mergeDoc:merge,
       mergeDocShard:merge,
@@ -2631,6 +2754,8 @@ show(start);
         bump(coll,id,key,delta){ return fsMod.setDoc(ref(coll,shardName(id,myShard)), {counts:{[key]:fsMod.increment(delta===undefined?1:delta)}}, {merge:true}); },
         reset(coll,id){ return resetAll(coll,id,{counts:{}}); },
         subscribeDoc:multiSub,
+        // main doc only (no shards): for players who never need the other players' writes
+        subscribeMain(coll,id,cb){ return fsMod.onSnapshot(ref(coll,id), s=>cb(s.data()||{})); },
         setDoc:resetAll,
         mergeDoc(coll,id,obj){ return fsMod.setDoc(ref(coll,id), obj, {merge:true}); },
         mergeDocShard(coll,id,obj){ return fsMod.setDoc(ref(coll,shardName(id,myShard)), obj, {merge:true}); },
@@ -2668,9 +2793,9 @@ show(start);
     myVote = (myVote===null||myVote==='') ? null : parseInt(myVote,10);
 
     function render(counts){
-      let total=0; for(let i=0;i<n;i++) total+=(counts[i]||0);
+      let total=0; for(let i=0;i<n;i++) total+=Math.max(0,counts[i]||0);   // clamp: a re-vote after a Reset can decrement a cleared count
       opts.forEach(function(b,i){
-        const c=counts[i]||0, pct=total?Math.round(c/total*100):0;
+        const c=Math.max(0,counts[i]||0), pct=total?Math.round(c/total*100):0;
         b.querySelector('.poll-opt-fill').style.width=(total?c/total*100:0)+'%';
         b.querySelector('.poll-opt-count').textContent=c+(c===1?' vote':' votes');
         b.querySelector('.poll-opt-pct').textContent=pct+'%';
@@ -3022,7 +3147,7 @@ show(start);
         hintEl.textContent = state.game ? 'Roll as many times as you like. Pick a new game to reset.' : 'Choose a game to begin.';
       } else {
         hintEl.textContent = !state.game ? 'Waiting for the instructor to choose a game…'
-          : (myVote!==null ? 'Your pick is locked in — watch the class results and rolls update live.'
+          : (myVote!==null ? 'Your pick is locked in. Watch the class results and rolls update live.'
                            : 'Tap your prediction below.');
       }
     }
@@ -3070,9 +3195,9 @@ show(start);
 
     function render(){
       const counts=state.counts||{}, released=!!state.released;
-      let total=0; for(let i=0;i<n;i++) total+=(counts[i]||0);
+      let total=0; for(let i=0;i<n;i++) total+=Math.max(0,counts[i]||0);   // clamp: a re-vote after a Reset can decrement a cleared count
       opts.forEach(function(b,i){
-        const c=counts[i]||0, pct=total?Math.round(c/total*100):0;
+        const c=Math.max(0,counts[i]||0), pct=total?Math.round(c/total*100):0;
         b.querySelector('.poll-opt-fill').style.width=(released&&total?c/total*100:0)+'%';
         b.querySelector('.poll-opt-count').textContent=c+(c===1?' vote':' votes');
         b.querySelector('.poll-opt-pct').textContent=pct+'%';
@@ -3095,13 +3220,13 @@ show(start);
       if(HOST){
         releaseBtn.textContent = released ? 'Hide results' : 'Release results';
         hintEl.textContent = released ? 'Results are on every screen.'
-          : (total+' secret ballot'+(total===1?'':'s')+' in — release when the class is ready.');
+          : (total+' secret ballot'+(total===1?'':'s')+' in. Release when the class is ready.');
       } else if(released){
         hintEl.textContent = 'The results are in!';
       } else if(myVote!==null){
         hintEl.textContent = 'Your vote is locked in. Results stay secret until your instructor releases them…';
       } else {
-        hintEl.textContent = 'Click your answer — votes stay secret until the instructor releases the results.';
+        hintEl.textContent = 'Select your answer. Votes stay secret until the instructor releases the results.';
       }
     }
 
@@ -3924,11 +4049,21 @@ show(start);
     });
     if(ENTRY && !mine) submitBtn.disabled = true;   // type every answer before locking in
 
+    const submitLabel=submitBtn.textContent, hintLabel=hintEl.textContent;
+    let lastN=0;
+    // the host's Reset clears the class tally; a student who had locked in sees the count fall to zero and may answer again
+    function unlockAfterReset(){
+      mine=null; try{ localStorage.removeItem(doneKey); }catch(e){}
+      ranges.forEach(function(r){ r.disabled=false; });
+      submitBtn.textContent=submitLabel; hintEl.textContent=hintLabel;
+      submitBtn.disabled = ENTRY ? !allFilled() : (BUDGET ? sumRanges()<=0 : false);
+      updateBudget();
+    }
     function lockIfDone(){
       if(!mine) return;
       ranges.forEach(function(r,i){ if(mine[i]!==undefined){ r.value=mine[i]; if(nums[i]) nums[i].textContent=mine[i]; } r.disabled=true; });
       submitBtn.disabled=true; submitBtn.textContent='Locked in ✓';
-      hintEl.textContent='Your guesses are in — the class distribution is on the instructor’s screen.';
+      hintEl.textContent='Your estimate is in. The class distribution is on the instructor’s screen.';
       updateBudget();
     }
     updateBudget();
@@ -3945,6 +4080,7 @@ show(start);
         cat.n+=cnt; cat.sum+=v*cnt; cat.vals.push([v,cnt]);
       });
       totalEl.textContent = perCat[0] ? perCat[0].n : 0;
+      { const n0 = perCat[0] ? perCat[0].n : 0; if(!HOST && mine && lastN>0 && n0===0) unlockAfterReset(); lastN = n0; }
       if(!HOST) return;
       // AX = axis maximum, BINW = histogram bin width. Fixed at GMAX for sliders;
       // for ENTRY mode it grows/shrinks to fit the largest guess (and, once the
@@ -3978,8 +4114,10 @@ show(start);
         let statsTxt='no guesses yet';
         if(cat.n){
           cat.vals.sort(function(a,b){return a[0]-b[0];});
-          let med=0, seen=0, half=(cat.n+1)/2;
-          for(const [v,cnt] of cat.vals){ seen+=cnt; if(seen>=half){ med=v; break; } }
+          // median: average the two middle guesses when the count is even (10 and 20 -> 15)
+          let lo=null, hi=null, seen=0; const kLo=Math.floor((cat.n-1)/2), kHi=Math.floor(cat.n/2);
+          for(const [v,cnt] of cat.vals){ if(lo===null && seen+cnt>kLo) lo=v; if(seen+cnt>kHi){ hi=v; break; } seen+=cnt; }
+          const med=(lo+hi)/2;
           statsTxt='n='+cat.n+' · median '+FMT(med)+' · mean '+FMT(cat.sum/cat.n);
         }
         sec.querySelectorAll('[data-gu-stats="'+c+'"]').forEach(function(e){ e.textContent=statsTxt; });
@@ -4037,7 +4175,7 @@ show(start);
     if(HOST){
       sec.classList.add('host');
       studentBox.hidden=true; hostBox.hidden=false;
-      hintEl.textContent='Live distributions — students guess on their own screens.';
+      hintEl.textContent='Live distributions. Students submit on their own screens.';
       resetBtn.hidden=false;
       resetBtn.addEventListener('click', function(){
         if(confirm('Reset all guesses for this question?')) backend.reset('polls', id);
@@ -4192,6 +4330,8 @@ show(start);
 
   // ---- wire each ranking slide ---------------------------------------------
   // Each student contributes one key per item: "<itemIdx>_<rankPos>" (sharded).
+  // Rich mode (data-rk-rich): the host's reveal is a broadcast `released` flag on
+  // the main doc, and every screen switches to an animated results board.
   rankings.forEach(function(sec){
     const id=sec.dataset.rkId;
     const list=sec.querySelector('[data-rk-list]');
@@ -4200,13 +4340,18 @@ show(start);
     const submitBtn=sec.querySelector('[data-rk-submit]');
     const resetBtn=sec.querySelector('[data-rk-reset]');
     const revealBtn=sec.querySelector('[data-rk-revealbtn]');
+    const replayBtn=sec.querySelector('[data-rk-replay]');
     const noteEl=sec.querySelector('[data-rk-note]');
+    const resEl=sec.querySelector('[data-rk-res]');
     let items=Array.from(list.querySelectorAll('.rk-item'));
     const N=items.length;
     const labels=items.map(it=>it.querySelector('.rk-name').textContent);
     const answer = sec.dataset.rkAnswer ? JSON.parse(sec.dataset.rkAnswer) : null;
     const values = sec.dataset.rkValues ? JSON.parse(sec.dataset.rkValues) : null;
+    const rich = (sec.dataset.rkRich && answer) ? JSON.parse(sec.dataset.rkRich) : null;
     sec.addEventListener('keydown', e=>{ if(navKeys.indexOf(e.key)>-1) e.stopPropagation(); });
+    const WAIT_HOST='Your ranking is in. The class consensus is on the instructor’s screen.';
+    const WAIT_RICH='Your ranking is in. The real answer appears when your instructor reveals it.';
 
     function relabelRanks(){
       Array.from(list.querySelectorAll('.rk-item')).forEach(function(it,p){
@@ -4221,79 +4366,240 @@ show(start);
       relabelRanks();
     }
 
-    const doneKey='rk-done:'+id;
-    let done = localStorage.getItem(doneKey)==='1';
+    const doneKey='rk-done:'+id, mineKey='rk-mine:'+id;
+    let done=false, mine=null;
+    try{ done = localStorage.getItem(doneKey)==='1'; }catch(e){}
+    try{ const m=JSON.parse(localStorage.getItem(mineKey)||'null'); if(Array.isArray(m)&&m.length===N) mine=m; }catch(e){}
 
-    function render(counts){
-      // average rank per item across the class
+    // per-item tallies: at[i][p] = students who put item i at place p (1-based)
+    function tally(counts){
+      const at=[]; for(let i=0;i<N;i++) at.push(new Array(N+1).fill(0));
       const sum=new Array(N).fill(0), cnt=new Array(N).fill(0);
-      Object.keys(counts).forEach(function(k){
+      Object.keys(counts||{}).forEach(function(k){
         const m=k.match(/^(\d+)_(\d+)$/); if(!m) return;
         const i=+m[1], p=+m[2], c=counts[k]||0;
-        if(i>=N||p<1||p>N) return;
-        sum[i]+=p*c; cnt[i]+=c;
+        if(i>=N||p<1||p>N||c<=0) return;
+        at[i][p]+=c; sum[i]+=p*c; cnt[i]+=c;
       });
-      const responded = cnt.length? Math.max.apply(null,cnt) : 0;
-      totalEl.textContent=responded;
-      if(!HOST) return;
-      // sort items by average rank ascending (rank 1 = top)
-      const order=[]; for(let i=0;i<N;i++) order.push({i:i, avg: cnt[i]? sum[i]/cnt[i] : 999});
+      const avg=sum.map((s,i)=>cnt[i]? s/cnt[i] : null);
+      const order=[]; for(let i=0;i<N;i++) order.push({i:i, avg: avg[i]===null? 999 : avg[i]});
       order.sort((a,b)=> a.avg-b.avg || a.i-b.i);
+      const cons=new Array(N); order.forEach((o,p)=>cons[o.i]=p+1);
+      return {at:at, avg:avg, cnt:cnt, n: cnt.length? Math.max.apply(null,cnt) : 0, order:order, cons:cons};
+    }
+
+    function render(counts){
+      const t=tally(counts);
+      totalEl.textContent=t.n;
+      if(!HOST) return;
       const byIdx={}; Array.from(list.querySelectorAll('.rk-item')).forEach(it=>byIdx[it.dataset.idx]=it);
-      order.forEach(function(o){
+      t.order.forEach(function(o){
         const it=byIdx[o.i]; list.appendChild(it);
         let avgEl=it.querySelector('.rk-avg');
         if(!avgEl){ avgEl=document.createElement('span'); avgEl.className='rk-avg';
           it.insertBefore(avgEl, it.querySelector('.rk-val')); }
-        avgEl.textContent = cnt[o.i] ? ('avg '+ (sum[o.i]/cnt[o.i]).toFixed(1)) : '—';
+        avgEl.textContent = t.cnt[o.i] ? ('avg '+ t.avg[o.i].toFixed(1)) : '·';
       });
       relabelRanks();
     }
 
+    // ── rich results board ──────────────────────────────────────────────
+    const trueRank=new Array(N); if(answer) answer.forEach((idx,p)=>trueRank[idx]=p+1);
+    let unit = rich ? rich.units[0].key : null;
+    const escH = s=>String(s).replace(/[&<>"]/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+    const fmtN = (v,r)=>{ r=+r||1; const x=Math.round(v/r)*r; return x.toLocaleString('en-US',{maximumFractionDigits: r<1? (String(r).split('.')[1]||'').length : 0}); };   // round:0 means whole numbers
+    function unitOf(){ return rich.units.find(u=>u.key===unit) || rich.units[0]; }
+    function shown(i){ const u=unitOf(); return fmtN(rich.amt[i]*u.factor, u.round); }
+    const pct = x=> Math.round(x*100)+'%';
+    const placeWord = p=> '#'+p;
+    let timers=[];
+    function clearTimers(){ timers.forEach(clearTimeout); timers=[]; }
+
+    function calloutsHtml(t){
+      if(!t.n) return '';
+      // biggest surprise: the item whose average place is farthest from the truth
+      let sI=0, sD=-1;
+      for(let i=0;i<N;i++){ if(t.avg[i]===null) continue; const d=Math.abs(t.avg[i]-trueRank[i]); if(d>sD){ sD=d; sI=i; } }
+      // best read: the highest share placed exactly right
+      let bI=0, bS=-1;
+      for(let i=0;i<N;i++){ const s=t.cnt[i]? t.at[i][trueRank[i]]/t.cnt[i] : 0; if(s>bS){ bS=s; bI=i; } }
+      let exact=0, near=0;
+      for(let i=0;i<N;i++){ const r=trueRank[i]; exact+=t.at[i][r]; near+=t.at[i][r]+(r>1?t.at[i][r-1]:0)+(r<N?t.at[i][r+1]:0); }
+      exact/=t.n; near/=t.n;
+      const sAvg=t.avg[sI], dir = sAvg>trueRank[sI] ? 'lower' : 'higher';
+      const c1 = sD<0.75
+        ? '<b>No big surprises.</b> The class put every item within one place of the truth, on average.'
+        : '<b>'+escH(labels[sI])+'</b>: the class put it at about #'+sAvg.toFixed(1)+' on average, far '+dir+' than its real place, #'+trueRank[sI]+'.';
+      const c2 = '<b>'+pct(bS)+'</b> of the class put <b>'+escH(labels[bI])+'</b> at #'+trueRank[bI]+', exactly right.';
+      const c3 = 'A typical student put <b>'+exact.toFixed(1)+' of '+N+'</b> in exactly the right place, and <b>'+near.toFixed(1)+'</b> within one place.';
+      return '<div class="rk-calls">'
+        +'<div class="rk-call surprise"><div class="rk-call-h">Biggest surprise</div><div>'+c1+'</div></div>'
+        +'<div class="rk-call good"><div class="rk-call-h">What the class got right</div><div>'+c2+'</div></div>'
+        +'<div class="rk-call score"><div class="rk-call-h">Class score</div><div>'+c3+'</div></div></div>';
+    }
+
+    function boardHtml(t){
+      const u=unitOf(), maxA=Math.max.apply(null, rich.amt);
+      const haveClass=t.n>0, youCol=(!HOST && mine);
+      let myExact=0;
+      if(youCol) mine.forEach((idx,p)=>{ if(trueRank[idx]===p+1) myExact++; });
+      let h='<div class="rk-res-top">';
+      if(youCol) h+='<div class="rk-you-head">You put <b>'+myExact+' of '+N+'</b> in exactly the right place.</div>';
+      else h+='<div class="rk-res-kicker">The real ranking'+(haveClass?' and how the class did':'')+'</div>';
+      if(rich.units.length>1){
+        h+='<div class="rk-units" role="group" aria-label="Units">'+rich.units.map(x=>
+          '<button type="button" data-rk-unit="'+escH(x.key)+'"'+(x.key===unit?' class="on"':'')+'>'+escH(x.label)+'</button>').join('')+'</div>';
+      }
+      h+='</div>';
+      if(rich.gnames.length){
+        h+='<div class="rk-legend">'+rich.gnames.map((g,k)=>'<span><i class="g'+k+'"></i>'+escH(g)+'</span>').join('')+'</div>';
+      }
+      h+='<div class="rk-grid'+(haveClass?'':' noclass')+(youCol?' you':'')+'">';
+      h+='<div class="rk-gh">Real</div><div class="rk-gh">'+escH(u.head)+'</div>';
+      if(youCol) h+='<div class="rk-gh c">You</div>';
+      if(haveClass) h+='<div class="rk-gh c">Class put it</div><div class="rk-gh">Exactly right <span class="rk-gh-sub">how the class spread it, #1 to #'+N+'</span></div>';
+      answer.forEach(function(idx,p){
+        const r=p+1, d=((N-r)*0.62 + (r===1?0.9:0)).toFixed(2);
+        const w=Math.max(1.5, rich.amt[idx]/maxA*100).toFixed(1);
+        const g=rich.grp[idx], tag=rich.tags[idx];
+        h+='<div class="rk-r rk-rn" style="--d:'+d+'s"><span>'+r+'</span></div>';
+        h+='<div class="rk-r rk-rb" style="--d:'+d+'s"><div class="rk-rname">'+escH(labels[idx])+(tag?' <small>('+escH(tag)+')</small>':'')+'</div>'
+          +'<div class="rk-bar"><i class="g'+(g<0?'x':g)+'" style="--w:'+w+'%"></i><b data-rk-num="'+idx+'">'+shown(idx)+'</b><em>'+escH(u.suffix)+'</em></div></div>';
+        if(youCol){
+          const yp=mine.indexOf(idx)+1, off=Math.abs(yp-r);
+          h+='<div class="rk-r rk-rc '+(off===0?'ok':off<=2?'near':'far')+'" style="--d:'+d+'s"><span>#'+yp+'</span>'
+            +'<small>'+(off===0?'✓ right':(yp>r?'▼ '+off+' too low':'▲ '+off+' too high'))+'</small></div>';
+        }
+        if(haveClass){
+          const cp=t.cons[idx], off=Math.abs(cp-r);
+          h+='<div class="rk-r rk-rc '+(off===0?'ok':off<=2?'near':'far')+'" style="--d:'+d+'s"><span>#'+cp+'</span>'
+            +'<small>'+(off===0?'✓ right':(cp>r?'▼ '+off+' too low':'▲ '+off+' too high'))+'</small></div>';
+          const n=t.cnt[idx]||0, ex=n? t.at[idx][r]/n : 0;
+          let strip='';
+          for(let q=1;q<=N;q++){
+            const sh=n? t.at[idx][q]/n : 0;
+            strip+='<span class="'+(q===r?'hit':'')+'" style="--a:'+Math.min(1, 0.08+sh*1.6).toFixed(2)+'" title="'+pct(sh)+' put it #'+q+'"></span>';
+          }
+          h+='<div class="rk-r rk-rx" style="--d:'+d+'s"><b>'+pct(ex)+'</b><div class="rk-strip">'+strip+'</div></div>';
+        }
+      });
+      h+='</div>';
+      h+='<div class="rk-r rk-callwrap" style="--d:'+((N-1)*0.62+1.6).toFixed(2)+'s">'+calloutsHtml(t)+'</div>';
+      return h;
+    }
+
+    function countUp(){
+      // tick each bar's number up from zero in step with its row's entrance
+      const u=unitOf();
+      resEl.querySelectorAll('[data-rk-num]').forEach(function(el){
+        const idx=+el.dataset.rkNum, target=rich.amt[idx]*u.factor;
+        const delay=parseFloat(getComputedStyle(el.closest('.rk-r')).getPropertyValue('--d'))*1000||0;
+        el.textContent=fmtN(0,u.round);
+        timers.push(setTimeout(function(){
+          const t0=performance.now(), dur=900;
+          (function step(now){
+            const k=Math.min(1,(now-t0)/dur), e=1-Math.pow(1-k,3);
+            el.textContent=fmtN(target*e, u.round);
+            if(k<1) requestAnimationFrame(step); else el.textContent=fmtN(target,u.round);
+          })(t0);
+        }, delay+120));
+      });
+    }
+
+    let revealed=false, lastT=null;
+    function showBoard(animate){
+      clearTimers();
+      resEl.innerHTML=boardHtml(lastT||tally({}));
+      resEl.classList.toggle('anim', !!animate);
+      if(animate) countUp();
+      resEl.querySelectorAll('[data-rk-unit]').forEach(b=>b.addEventListener('click', function(){
+        unit=b.dataset.rkUnit; showBoard(false);
+      }));
+    }
+    function setRevealed(on, animate){
+      revealed=on;
+      sec.classList.toggle('rk-revealed', on);
+      list.hidden=on; resEl.hidden=!on;
+      if(noteEl) noteEl.hidden=!on;
+      if(on) showBoard(animate); else { clearTimers(); resEl.innerHTML=''; }
+      if(HOST){
+        revealBtn.textContent=on?'Hide answer':'Reveal answer'; revealBtn.classList.toggle('on',on);
+        if(replayBtn) replayBtn.hidden=!on;
+        hintEl.textContent = on ? 'The answer is on every screen.' : 'Live consensus ranking. Students order on their own screens.';
+      } else {
+        submitBtn.hidden=on;
+        if(on) hintEl.textContent = mine ? 'Your placements are in the “You” column.' : (done ? 'Here is the real ranking.' : 'Here is the real ranking.');
+        else hintEl.textContent = done ? WAIT_RICH : sec.dataset.rkPrompt;
+      }
+    }
+
     if(HOST){
       sec.classList.add('host');
-      hintEl.textContent='Live consensus ranking — students order on their own screens.';
+      hintEl.textContent='Live consensus ranking. Students order on their own screens.';
       resetBtn.hidden=false;
-      resetBtn.addEventListener('click', function(){ if(confirm('Reset all rankings for this question?')) backend.reset('polls', id); });
+      resetBtn.addEventListener('click', function(){
+        if(!confirm('Reset all rankings for this question?')) return;
+        if(rich) backend.setDoc('polls', id, {counts:{}, released:false}); else backend.reset('polls', id);
+      });
       if(revealBtn && answer){
-        revealBtn.hidden=false; let shown=false;
-        revealBtn.addEventListener('click', function(){
-          shown=!shown;
-          revealBtn.textContent=shown?'Hide answer':'Reveal answer'; revealBtn.classList.toggle('on',shown);
-          const byIdx={}; Array.from(list.querySelectorAll('.rk-item')).forEach(it=>byIdx[it.dataset.idx]=it);
-          if(shown){
-            answer.forEach(function(idx){ const it=byIdx[idx]; list.appendChild(it); it.classList.add('correct');
-              const v=it.querySelector('[data-rk-val]');
-              if(values && values[idx]){ v.textContent=values[idx]; v.hidden=false; } });
-            relabelRanks();
-            if(noteEl) noteEl.hidden=false;
-          } else {
-            Array.from(list.querySelectorAll('.rk-item')).forEach(function(it){ it.classList.remove('correct');
-              const v=it.querySelector('[data-rk-val]'); v.hidden=true; });
-            render(lastCounts); if(noteEl) noteEl.hidden=true;
-          }
-        });
+        revealBtn.hidden=false;
+        if(rich){
+          revealBtn.addEventListener('click', ()=> backend.mergeDoc('polls', id, {released:!revealed}));
+          if(replayBtn) replayBtn.addEventListener('click', ()=> showBoard(true));
+        } else {
+          let shownA=false;
+          revealBtn.addEventListener('click', function(){
+            shownA=!shownA;
+            revealBtn.textContent=shownA?'Hide answer':'Reveal answer'; revealBtn.classList.toggle('on',shownA);
+            const byIdx={}; Array.from(list.querySelectorAll('.rk-item')).forEach(it=>byIdx[it.dataset.idx]=it);
+            if(shownA){
+              answer.forEach(function(idx){ const it=byIdx[idx]; list.appendChild(it); it.classList.add('correct');
+                const v=it.querySelector('[data-rk-val]');
+                if(values && values[idx]){ v.textContent=values[idx]; v.hidden=false; } });
+              relabelRanks();
+              if(noteEl) noteEl.hidden=false;
+            } else {
+              Array.from(list.querySelectorAll('.rk-item')).forEach(function(it){ it.classList.remove('correct');
+                const v=it.querySelector('[data-rk-val]'); v.hidden=true; });
+              render(lastCounts); if(noteEl) noteEl.hidden=true;
+            }
+          });
+        }
       }
     } else {
+      sec.dataset.rkPrompt=hintEl.textContent;
       items.forEach(function(it){
-        it.querySelector('[data-rk-up]').addEventListener('click', function(){ if(!done) move(it,-1); });
-        it.querySelector('[data-rk-down]').addEventListener('click', function(){ if(!done) move(it,1); });
+        it.querySelector('[data-rk-up]').addEventListener('click', function(){ if(!done && !revealed) move(it,-1); });
+        it.querySelector('[data-rk-down]').addEventListener('click', function(){ if(!done && !revealed) move(it,1); });
       });
+      if(mine){ const byIdx={}; items.forEach(it=>byIdx[it.dataset.idx]=it); mine.forEach(i=>{ if(byIdx[i]) list.appendChild(byIdx[i]); }); }
       if(done){ list.classList.add('locked'); submitBtn.disabled=true; submitBtn.textContent='Locked in ✓';
-        hintEl.textContent='Your ranking is in — the class consensus is on the instructor’s screen.'; }
+        hintEl.textContent= rich ? WAIT_RICH : WAIT_HOST; }
       submitBtn.addEventListener('click', function(){
-        if(done) return;
-        Array.from(list.querySelectorAll('.rk-item')).forEach(function(it,p){
-          backend.bump('polls', id, it.dataset.idx+'_'+(p+1));
-        });
-        done=true; localStorage.setItem(doneKey,'1'); list.classList.add('locked');
+        if(done || revealed) return;
+        const ord=Array.from(list.querySelectorAll('.rk-item')).map(it=>+it.dataset.idx);
+        ord.forEach(function(idx,p){ backend.bump('polls', id, idx+'_'+(p+1)); });
+        done=true; mine=ord;
+        try{ localStorage.setItem(doneKey,'1'); localStorage.setItem(mineKey, JSON.stringify(ord)); }catch(e){}
+        list.classList.add('locked');
         submitBtn.disabled=true; submitBtn.textContent='Locked in ✓';
-        hintEl.textContent='Your ranking is in — the class consensus is on the instructor’s screen.';
+        hintEl.textContent= rich ? WAIT_RICH : WAIT_HOST;
       });
     }
     let lastCounts={};
     relabelRanks();
-    backend.subscribe('polls', id, function(counts){ lastCounts=counts; render(counts); });
+    if(rich){
+      backend.subscribeDoc('polls', id, function(d){
+        d=d||{}; lastCounts=d.counts||{}; lastT=tally(lastCounts);
+        render(lastCounts);
+        const rel=!!d.released;
+        if(rel && !revealed) setRevealed(true, true);
+        else if(!rel && revealed) setRevealed(false);
+        else if(rel && revealed && !resEl.classList.contains('anim')) showBoard(false);
+      });
+    } else {
+      backend.subscribe('polls', id, function(counts){ lastCounts=counts; render(counts); });
+    }
   });
 
   // ---- wire each opinion-spectrum slide ------------------------------------
@@ -4502,7 +4808,7 @@ show(start);
         revealBtn.hidden=!opened; closeBtn.hidden=!opened; resetBtn.hidden=!opened;
         revealBtn.textContent = released ? 'Hide results' : 'Release results';
         hintEl.textContent = released ? 'Results are on every screen.'
-          : (agg.n+' guess'+(agg.n===1?'':'es')+' in — release when the class is ready.');
+          : (agg.n+' guess'+(agg.n===1?'':'es')+' in. Release when the class is ready.');
       } else {
         studentBox.hidden=released;
         if(released) hintEl.textContent='The results are in!';
@@ -6242,7 +6548,9 @@ show(start);
     sec.addEventListener('keydown', e=>{ if(navKeys.indexOf(e.key)>-1) e.stopPropagation(); });
 
     const doneKey='sh-done:'+selfId;
-    let mine=null; try{ mine=JSON.parse(localStorage.getItem(doneKey)); }catch(e){ mine=null; }
+    // Saved as {s:<session>, v:[...]}; an instructor reset writes a new session, which clears a saved response
+    // (Nov 2 2026). Older saves are a bare array and count as session 0.
+    let mine=null, mineS=0; try{ const o=JSON.parse(localStorage.getItem(doneKey)); if(Array.isArray(o)){ mine=o; } else if(o&&o.v){ mine=o.v; mineS=o.s||0; } }catch(e){ mine=null; }
     let selfState={}, preState={};
 
     // aggregate a doc's counts into per-statement {n, mean, bins:[[v,cnt]]}
@@ -6289,6 +6597,7 @@ show(start);
           sec.querySelector('[data-sh-meanlbl="'+i+'"]').textContent=Math.round(cat.mean); }
         else meanEl.hidden=true;
         let st = cat.n ? ('n='+cat.n+' · avg '+Math.round(cat.mean)+'/100 · '+meanLabel(cat.mean)) : 'no responses';
+        if(phase==='post' && pre && pre[i].n) st = 'before n='+pre[i].n+', now '+st;
         statEl.textContent=st;
         // ghost + arrow + delta (post only)
         const ghostEl=sec.querySelector('[data-sh-ghost="'+i+'"]');
@@ -6305,7 +6614,7 @@ show(start);
           deltaEl.hidden=false;
           if(Math.abs(d)<2){ deltaEl.className='sh-delta flat'; deltaEl.textContent='↔ barely moved ('+(d>=0?'+':'')+Math.round(d)+')'; }
           else { deltaEl.className='sh-delta '+(d>0?'better':'worse');
-            deltaEl.textContent=(d>0?'→ ':'← ')+'moved '+Math.abs(Math.round(d))+' pts toward '+(d>0?RIGHT:LEFT); }
+            deltaEl.textContent=(d>0?'→ ':'← ')+'class average moved '+Math.abs(Math.round(d))+' pts toward '+(d>0?RIGHT:LEFT); }
         } else if(phase==='post'){ ghostEl.hidden=true; arrowEl.hidden=true; deltaEl.hidden=true; }
       }
     }
@@ -6331,20 +6640,25 @@ show(start);
 
     if(HOST){
       revealBtn.addEventListener('click', function(){ backend.mergeDoc('polls', selfId, {released:!selfState.released}); });
-      resetBtn.addEventListener('click', function(){ if(confirm('Reset the '+phase+' responses for this question?')) backend.reset('polls', selfId); });
+      resetBtn.addEventListener('click', function(){ if(confirm('Reset the '+phase+' responses for this question?'))
+        Promise.resolve(backend.reset('polls', selfId)).then(function(){ backend.mergeDoc('polls', selfId, {session:Date.now(), released:false}); }); });
     } else {
       if(mine!==null){ ranges.forEach((r,i)=>{ r.value=mine[i]; r.disabled=true; }); }
       submitBtn.addEventListener('click', function(){
         if(mine!==null) return;
         mine=ranges.map(r=>Math.max(0,Math.min(100, parseInt(r.value,10)||0)));
-        localStorage.setItem(doneKey, JSON.stringify(mine));
+        mineS=selfState.session||0; localStorage.setItem(doneKey, JSON.stringify({s:mineS, v:mine}));
         const upd={counts:{}}; mine.forEach((v,i)=>{ upd.counts[i+'_'+v]=backend.inc(1); });
         backend.mergeDocShard('polls', selfId, upd);
         ranges.forEach(r=>r.disabled=true); submitBtn.disabled=true; submitBtn.textContent='Locked in ✓';
         studentBox.hidden=true; render();
       });
     }
-    backend.subscribeDoc('polls', selfId, function(d){ selfState=d||{}; render(); });
+    backend.subscribeDoc('polls', selfId, function(d){ selfState=d||{};
+      if(!HOST && mine!==null && (selfState.session||0)!==mineS){   // the instructor reset this question: vote again
+        mine=null; try{ localStorage.removeItem(doneKey); }catch(e){}
+        ranges.forEach(r=>{ r.disabled=false; r.value=50; }); submitBtn.disabled=false; submitBtn.textContent='Lock in my responses'; studentBox.hidden=false; }
+      render(); });
     if(phase==='post') backend.subscribeDoc('polls', preId, function(d){ preState=d||{}; render(); });
   });
 
@@ -6352,8 +6666,40 @@ show(start);
   // Firestore carries ONLY {open, session, n} — never a name or an email. Student
   // PII is POSTed straight from their browser to the Apps Script endpoint, because
   // the Firestore rules for this project are world-readable.
+  // ---- daily attendance code (opt-in per slide: data-at-code) -------------
+  // Derived from the local date only, so the host screen and every student laptop agree
+  // without a server. Words are easy to read off a projector; the number makes guessing slow.
+  function atDayCode(d){
+    const W=['SAGUARO','MESQUITE','OCOTILLO','CHOLLA','PALOVERDE','CREOSOTE','JAVELINA','ROADRUNNER',
+      'GILA','HAWK','COYOTE','QUAIL','MONSOON','ARROYO','CANYON','MESA','BUTTE','TORTOISE','BOBCAT',
+      'CACTUS','YUCCA','AGAVE','IRONWOOD','SYCAMORE','COTTONWOOD','WILLOW','HERON','FALCON','OWL',
+      'WREN','LIZARD','BEETLE','SPRING','RIVER','DELTA','DUNE','BASIN','RIDGE','CLOUD','THUNDER',
+      'RAIN','SUNSET','DAWN','EMBER','CEDAR','JUNIPER','PINYON','ASPEN','POPPY','LUPINE','SAGE',
+      'FERN','MOSS','LICHEN','CORAL','OTTER','BISON','ELK','LARK'];
+    const key=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate(), str='sos110|attend|'+key+'|ocotillo';
+    let h=2166136261;
+    for(let i=0;i<str.length;i++){ h^=str.charCodeAt(i); h=Math.imul(h,16777619); }
+    h=h>>>0; return W[h%W.length]+'-'+(10+Math.floor(h/W.length)%90);
+  }
+  function atNorm(c){ return String(c||'').toUpperCase().replace(/[^A-Z0-9]/g,''); }
+  if(HOST && attends.some(function(sec){ return sec.dataset.atCode==='1'; }) && !document.querySelector('.at-codepill')){
+    const pill=document.createElement('button'), big=document.createElement('div');
+    pill.type='button'; pill.className='at-codepill'; pill.title='Click to show the code full-screen';
+    big.className='at-codebig'; big.hidden=true;
+    function paint(){
+      const c=atDayCode(new Date());
+      pill.innerHTML='<span>Today&rsquo;s code</span><b>'+c+'</b>';
+      big.innerHTML='<span>Today&rsquo;s attendance code</span><b>'+c+'</b><em>Enter it in the attendance pop-up. Click anywhere to close.</em>';
+    }
+    paint(); setInterval(paint, 60000);
+    pill.addEventListener('click', function(e){ e.stopPropagation(); big.hidden=false; });
+    big.addEventListener('click', function(e){ e.stopPropagation(); big.hidden=true; });
+    document.body.appendChild(pill); document.body.appendChild(big);
+  }
+
   attends.forEach(function(sec){
     const id=sec.dataset.atId, CHAPTER=sec.dataset.atChapter;
+    const NEEDCODE=sec.dataset.atCode==='1';
     const URL_=(window.ATTENDANCE_URL||'').trim();
     // Students submit through a Google Form when one is configured (fast, and
     // Forms does the writing); ATTENDANCE_URL is still what the INSTRUCTOR's
@@ -6396,6 +6742,10 @@ show(start);
           '<label class="at-field"><span class="at-lbl">ASU email</span>'+
             '<input class="at-input" type="email" data-at-email autocomplete="email" '+
             'placeholder="asurite@asu.edu"></label>'+
+          (NEEDCODE ? '<label class="at-field"><span class="at-lbl">Today&rsquo;s code</span>'+
+            '<input class="at-input at-codein" type="text" data-at-code autocomplete="off" autocapitalize="characters" '+
+            'spellcheck="false" placeholder="e.g. SAGUARO-42"></label>'+
+            '<div class="at-hint">Shown in the upper-right corner of the presentation screen.</div>' : '')+
           '<button class="at-submit" type="button" data-at-send>Submit</button>'+
           '<div class="at-msg" data-at-msg></div>'+
         '</div>'+
@@ -6411,6 +6761,7 @@ show(start);
     const firstEl=modal.querySelector('[data-at-first]');
     const lastEl=modal.querySelector('[data-at-last]');
     const mailEl=modal.querySelector('[data-at-email]');
+    const codeEl=modal.querySelector('[data-at-code]');
     const sendBtn=modal.querySelector('[data-at-send]');
     const msgEl=modal.querySelector('[data-at-msg]');
     const formBox=modal.querySelector('[data-at-form]');
@@ -6440,6 +6791,20 @@ show(start);
                           : !ln ? 'Please enter your last name.'
                                 : 'Please use your ASU email address — it must end in @asu.edu.';
         return;
+      }
+      // the daily code only gates Submit: it is checked here and never sent or stored
+      if(codeEl){
+        const ok = atNorm(codeEl.value)!=='' && atNorm(codeEl.value)===atNorm(atDayCode(new Date()));
+        if(!ok){
+          const typed=!!atNorm(codeEl.value);
+          codeEl.value=''; codeEl.classList.add('bad');
+          msgEl.className='at-msg err';
+          msgEl.textContent=(typed ? 'That code is incorrect. ' : 'Please enter today\u2019s code. ')
+            +'Find the correct code in the upper right-hand corner of the presentation screen, then enter it again.';
+          setTimeout(function(){ try{ codeEl.focus(); }catch(e){} }, 30);
+          return;
+        }
+        codeEl.classList.remove('bad');
       }
       sendBtn.disabled=true; sendBtn.textContent='Sending…';
       msgEl.className='at-msg'; msgEl.textContent='';
@@ -6558,6 +6923,7 @@ show(start);
           formBox.hidden=false; doneBox.hidden=true;
           sendBtn.disabled=false; sendBtn.textContent='Submit';
           msgEl.textContent=''; msgEl.className='at-msg';
+          if(codeEl){ codeEl.value=''; codeEl.classList.remove('bad'); }
           modal.hidden=false;
           setTimeout(function(){ try{ firstEl.focus(); }catch(e){} }, 60);
         } else if(!open && !doneBox.hidden===false){ /* leave a finished card up */ }
