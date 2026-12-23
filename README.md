@@ -2,7 +2,7 @@
 
 A four-slide web deck for the in-class hand-off of the Module 2 Review.
 
-**Live:** https://ryanpcornell.github.io/sos110-module-2-review/
+**Live:** https://ryanpcornell.github.io/sos110-in-class-assignment-1/
 
 1. **Title**
 2. **Announcements** — upcoming assignments, plus a live attendance roll call the
